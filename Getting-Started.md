@@ -24,6 +24,10 @@ xbstrap install base      # Build and install base packages
 This step ensures you have the tools and libraries needed for building the OS.
 
 And finally, building the kernel:
-`./Meta/run.py --target-arch x86_64 --compiler clang --build-type release setup`
+```
+./Meta/run.py --target-arch x86_64 --compiler clang --build-type release setup
+```
 and if you want to run it:
-`./Meta/run.py --target-arch x86_64 --compiler clang --build-type release run-uefi|run-bios`
+```
+./Meta/run.py --target-arch x86_64 --compiler clang --build-type release run-uefi|run-bios
+```
